@@ -836,6 +836,19 @@ function App() {
           </div>
         </div>
       </section>
+      <div className="service-marquee" aria-label="Nationwide shipping and delivery, atelier appointments, bespoke tailoring, modest by design">
+        <div className="service-marquee-track">
+          {[0, 1].map(copy => (
+            <div className="service-marquee-group" key={copy} aria-hidden={copy === 1}>
+              <span>NATIONWIDE SHIPPING</span><i>✦</i>
+              <span>DELIVERY NATIONWIDE</span><i>✦</i>
+              <span>ATELIER APPOINTMENTS</span><i>✦</i>
+              <span>BESPOKE TAILORING</span><i>✦</i>
+              <span>MODEST BY DESIGN</span><i>✦</i>
+            </div>
+          ))}
+        </div>
+      </div>
       <section className="section-block scroll-reveal-section">
         <div className="section-heading">
           <div>
@@ -1775,18 +1788,6 @@ function App() {
           <img src={brandLogo} alt="81DRESSES" />
         </div>
       )}
-      <div className="service-marquee" aria-label="Nationwide shipping, atelier appointments, bespoke tailoring, modest by design">
-        <div className="service-marquee-track">
-          {[0, 1].map(copy => (
-            <div className="service-marquee-group" key={copy} aria-hidden={copy === 1}>
-              <span>NATIONWIDE SHIPPING</span><i>✦</i>
-              <span>ATELIER APPOINTMENTS</span><i>✦</i>
-              <span>BESPOKE TAILORING</span><i>✦</i>
-              <span>MODEST BY DESIGN</span><i>✦</i>
-            </div>
-          ))}
-        </div>
-      </div>
       {header}
       {mobileDrawer}
       <div className="page-content">{page}</div>

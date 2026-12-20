@@ -63,7 +63,7 @@ body {
   letter-spacing: .28em;
 }
 .service-marquee-group i {
-  color: #e66a2b;
+  color: var(--accent);
   font: normal 15px var(--body);
 }
 @keyframes service-marquee-scroll {
