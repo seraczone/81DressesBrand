@@ -1,0 +1,99 @@
+[
+  {
+    "name": "Navigate the 81DRESSES admin workspace",
+    "sanity": true,
+    "viewport": "desktop",
+    "covers": [
+      "admin sidebar navigation",
+      "dashboard overview",
+      "store KPIs",
+      "quick actions",
+      "preview-mode disclosure"
+    ],
+    "description": "Verifies the admin workspace opens with a clearly labelled preview dashboard and navigable management sections.",
+    "steps": [
+      "Open the admin workspace",
+      "Inspect the overview metrics and recent orders",
+      "Navigate to Products, Orders and Settings"
+    ],
+    "expected": "The admin shell, preview disclosure, dashboard panels and requested sections are visible and navigable; sample metrics are clearly identified as illustrative."
+  },
+  {
+    "name": "Manage catalogue products in the UI preview",
+    "viewport": "desktop",
+    "covers": [
+      "product list search",
+      "product status filtering",
+      "add product modal",
+      "edit product form",
+      "local preview state"
+    ],
+    "description": "Verifies product management controls work locally without implying persistent database writes.",
+    "steps": [
+      "Open Products",
+      "Add a product with a name, category and price",
+      "Save the product and confirm it appears in the list",
+      "Edit the new product"
+    ],
+    "expected": "The product is added and editable in the current UI session, and feedback clearly states that changes are preview-only."
+  },
+  {
+    "name": "Review and update an order status in preview",
+    "viewport": "desktop",
+    "covers": [
+      "order search",
+      "order status filter",
+      "order detail panel",
+      "order status update",
+      "sample CSV export"
+    ],
+    "description": "Verifies the order-management interface supports local review actions and labels all data as illustrative.",
+    "steps": [
+      "Open Orders",
+      "Search for order 81D-1048",
+      "Change its status to Dispatched",
+      "Open its detail panel and export the sample orders"
+    ],
+    "expected": "The filtered order is visible, status changes locally, the detail panel opens, and a sample CSV can be exported without claiming a real order was changed."
+  },
+  {
+    "name": "Use the admin workspace on mobile",
+    "viewport": "mobile",
+    "covers": [
+      "responsive admin layout",
+      "mobile navigation drawer",
+      "mobile tables and product rows",
+      "responsive forms"
+    ],
+    "description": "Verifies the admin navigation and management surfaces remain usable on a narrow screen.",
+    "steps": [
+      "Open the admin workspace at mobile width",
+      "Open the menu and navigate to Inventory",
+      "Open Products and add a product",
+      "Close the menu and inspect the page"
+    ],
+    "expected": "The navigation drawer opens and closes, content remains within the viewport, and product controls are usable without horizontal page overflow."
+  },
+  {
+    "name": "Inspect operational and configuration sections",
+    "viewport": "desktop",
+    "covers": [
+      "inventory overview",
+      "collections and customer sections",
+      "enquiries and appointments",
+      "reviews moderation",
+      "website content editor",
+      "delivery settings",
+      "reports",
+      "team and access",
+      "store settings"
+    ],
+    "description": "Verifies the full set of store-management sections is represented with honest preview-only actions.",
+    "steps": [
+      "Visit Inventory, Collections, Customers, Enquiries and Appointments",
+      "Visit Reviews, Website content and Delivery",
+      "Visit Reports, Team & access and Settings"
+    ],
+    "expected": "Every admin module renders its appropriate management interface and clearly indicates that persistence, access enforcement and live integrations are deferred."
+  }
+]
